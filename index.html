@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vertexa – Cybersecurity</title>
+  <!-- All the design lives in ONE CSS file: easy to explain -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============
+       HICK'S LAW: only 3 links + 1 button = 4 choices, so the visitor decides fast.
+       OCCAM'S RAZOR: no dropdown menu, no search bar, nothing useless. -->
+  <header>
+    <a class="brand" href="#top">VERTEXA</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn-small">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============
+         GOLDEN RATIO: the section is split in two columns of 61.8% / 38.2%
+         (ratio 1.618 : 1). The text takes the big part, the logo the small one.
+         VISUAL HIERARCHY: the eye reads in this order:
+         1) the huge title  2) the short subtitle  3) the dark button -->
+    <section class="hero">
+      <div class="hero-text">            <!-- big column (1.618) -->
+        <h1>Your data.<br>Protected.</h1>
+        <p class="subtitle">We secure networks, detect threats and respond to attacks, so you can focus on your work.</p>
+        <!-- HICK'S LAW: ONE main action only -->
+        <a href="#contact" class="btn">Get a free audit</a>
+      </div>
+
+      <div class="hero-logo">            <!-- small column (1) -->
+        <img src="logo.png" alt="Vertexa logo: a spiral shell made of dots">
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============
+         HICK'S LAW: exactly 3 choices (not 10). Easy to compare, easy to choose.
+         OCCAM'S RAZOR: each card = 1 title + 1 short sentence. -->
+    <section id="services">
+      <h2>What we do</h2>
+      <div class="cards">
+        <article>
+          <h3>Protect</h3>
+          <p>Firewalls, encryption and secure passwords for your company.</p>
+        </article>
+        <article>
+          <h3>Detect</h3>
+          <p>24/7 monitoring to spot suspicious activity early.</p>
+        </article>
+        <article>
+          <h3>Respond</h3>
+          <p>A fast team to stop an attack and restore your systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============
+         GOLDEN RATIO again: a big number (left, wide) and a short text (right, narrow) -->
+    <section id="about" class="about">
+      <p class="big-number">2026</p>
+      <p>Born in Blois. Our logo is a spiral, the shape of the golden ratio: security built on balance and simplicity.</p>
+    </section>
+
+    <!-- ============ CONTACT (final call to action) ============
+         VISUAL HIERARCHY: the only dark section of the page, so it stands out. -->
+    <section id="contact" class="contact">
+      <h2>Ready to be safe?</h2>
+      <a href="mailto:contact@vertexa.example" class="btn btn-light">Contact us</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>VERTEXA™ · Blois · Estd 2026</p>
+  </footer>
+
+</body>
+</html>
